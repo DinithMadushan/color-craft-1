@@ -1,0 +1,7 @@
+# color-craft-1 Requirements
+# Note: turtle and colorsys are built-in Python modules (Python 3.x)
+# No external dependencies required for basic functionality
+
+# Optional: for enhanced development
+# pytest==7.0.0  # for testing
+# black==22.0.0  # for code formatting
